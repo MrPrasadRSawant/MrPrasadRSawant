@@ -24,7 +24,7 @@ I build practical, secure and production-oriented AI applications for enterprise
 
 ## About Me
 
-I am an **AI Engineer with 3.5 years of professional experience** across software development, data and AI at **Vsky Solutions**. I build production GenAI systems that connect LLMs to enterprise data using RAG pipelines, LangGraph agents and MCP servers on top of Python, FastAPI and PostgreSQL.
+I am an **AI Engineer with 3.5 years of professional experience** across software development, data and AI at **Vsky Solutions**. My career at Vsky Solutions has progressed from Software Developer Trainee to Data Analyst to AI Engineer. I build production GenAI systems that connect LLMs to enterprise data using RAG pipelines, LangGraph agents and MCP servers on top of Python, FastAPI and PostgreSQL.
 
 I specialise in designing and developing production-oriented:
 
@@ -131,8 +131,13 @@ A deployed training management platform supporting platform administrators, tena
 ![AI Agents](https://img.shields.io/badge/AI_Agents-6A5ACD?style=flat-square)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-444444?style=flat-square)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-008080?style=flat-square)
 ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white)
+
+### Computer Vision
+
+![YOLO](https://img.shields.io/badge/YOLO-111111?style=flat-square)
 
 ### Backend and APIs
 
