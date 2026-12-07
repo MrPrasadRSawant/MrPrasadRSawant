@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Prasad Sawant 👋</h1>
 
 <h3 align="center">
-AI Engineer | Generative AI | RAG | AI Agents | FastAPI | PostgreSQL
+AI Engineer | RAG, LangGraph Agents, MCP | Python, FastAPI, PostgreSQL
 </h3>
 
 <p align="center">
@@ -24,7 +24,7 @@ I build practical, secure and production-oriented AI applications for enterprise
 
 ## About Me
 
-I am an **AI Engineer with nearly 3 years of professional experience** across Data Analytics and Artificial Intelligence.
+I am an **AI Engineer with 3.5 years of professional experience** across software development, data and AI at **Vsky Solutions**. I build production GenAI systems that connect LLMs to enterprise data using RAG pipelines, LangGraph agents and MCP servers on top of Python, FastAPI and PostgreSQL.
 
 I specialise in designing and developing production-oriented:
 
@@ -40,6 +40,17 @@ My experience includes document ingestion, chunking, embeddings, vector retrieva
 Before transitioning into AI Engineering, I worked as a Data Analyst, developing Python- and SQL-based ETL workflows and integrating platforms such as QuickBooks, Oracle NetSuite, Maconomy, SFTP systems and external APIs.
 
 My background in Mathematics and Data Analytics helps me build AI systems with a strong understanding of data quality, business processes and enterprise applications.
+
+### Recent Enterprise Work
+
+- AI candidate-processing workflow that reduced processing time from 20+ minutes to approximately 45 seconds per record.
+- LangGraph workflows for document extraction, validation and ERP integration, with checkpointing and human-in-the-loop review.
+- RAG over approximately 1,000 enterprise documents using hybrid search, pgvector, reranking and access control.
+- MCP servers that expose internal APIs as tools for AI assistants.
+
+I focus on measurable retrieval quality, agents that fail safely and reliable production backend services.
+
+**Open to:** AI Engineer, GenAI Engineer and LLM Engineer roles on product teams in Pune, Bengaluru and Hyderabad.
 
 ---
 
@@ -161,6 +172,8 @@ A deployed training management platform supporting platform administrators, tena
 
 ## Professional Experience
 
+**Vsky Solutions**
+
 ### AI Engineer
 
 **August 2025 – Present**
@@ -175,7 +188,7 @@ A deployed training management platform supporting platform administrators, tena
 
 ### Data Analyst
 
-**October 2023 – July 2025**
+**May 2023 – July 2025**
 
 - Built Python- and SQL-based data processing and reporting solutions.
 - Developed ETL workflows integrating QuickBooks, Oracle NetSuite, Maconomy, SFTP and external APIs.
